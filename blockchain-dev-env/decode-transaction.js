@@ -1,6 +1,5 @@
 const { ethers } = require("ethers");
 
-// Replace these values with any transaction copied from Etherscan.
 const tx = {
   hash: "0x553dcbbabc2cc6f463592b6e7c3b301e1058c9e575aaf390c096511899686aab",
   blockNumber: 26600596,
